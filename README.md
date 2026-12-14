@@ -27,9 +27,3 @@ Built with
 - shadcn/ui for the components
 - Vercel for hosting
 
- 
- What was learned
-
-- designing game rules that test a specific skill
-- planning a database and connect it to a website
-- How to run a fair experiment that compares different AI models
