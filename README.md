@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+The Last Garden
 
-## Getting Started
+A strategy board game about keeping a garden alive - built as a web app. I designed it for a research project testing how well AI models can reason and plan.
 
-First, run the development server:
+Play it on this site: https://thelastgarden.vercel.app
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+About the project
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+I wanted to test how well AI models can:
+- Share out limited resources
+- Plan several turns ahead
+- Adapt when something unexpected happens
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Most existing games are already in AI training data, so I designed a new one. I then played it against ChatGPT, Gemini and Claude, giving each model the game state every turn and recording its moves.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+ How the game works
 
-## Learn More
+- 2–4 players each grow and protect their own garden
+- Players draw seeds from a shared deck, and each seed is a different plant species with its own attributes
+- Random event cards change the game and force players to adapt
+- No accounts - players join a game by entering a name
 
-To learn more about Next.js, take a look at the following resources:
+Built with
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Next.js + React for the website
+- Supabase for the database (games, players, plants, event cards and actions)
+- shadcn/ui for the components
+- Vercel for hosting
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+ 
+ What was learned
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- designing game rules that test a specific skill
+- planning a database and connect it to a website
+- How to run a fair experiment that compares different AI models
